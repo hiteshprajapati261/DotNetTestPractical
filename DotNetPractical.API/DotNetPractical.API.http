@@ -1,0 +1,6 @@
+@DotNetPractical.API_HostAddress = http://localhost:5225
+
+GET {{DotNetPractical.API_HostAddress}}/worktask/
+Accept: application/json
+
+###
